@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+node_modules/
+dist/
+
+# Editor
+.vs/
+*.user
+
+# Secrets
+.env
+
+# Copies of saves, game files taken apart, downloaded tools and logs
+out/
